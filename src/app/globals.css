@@ -271,17 +271,6 @@ html[data-theme='dark'] .rk-mono-logo {
   filter: invert(1);
 }
 
-/* The footer's large wordmark is drawn black at low opacity; on dark it turns white. */
-[data-theme='dark'] .rk-footer-mark {
-  filter: brightness(0) invert(1);
-}
-
-@media (prefers-color-scheme: dark) {
-  [data-theme='system'] .rk-footer-mark {
-    filter: brightness(0) invert(1);
-  }
-}
-
 @media (max-width: 640px) {
   :root {
     --pad: 20px;

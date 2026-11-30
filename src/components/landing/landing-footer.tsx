@@ -16,10 +16,8 @@ export function LandingFooter({ latestPodcast, latestBlog }: LandingContentCards
       <div className="flex flex-col md:h-[clamp(18rem,42vh,28rem)]">
         <LandingContentCards latestPodcast={latestPodcast} latestBlog={latestBlog} />
       </div>
-      <div className="flex flex-1 items-center border-t border-[var(--rule)] bg-[var(--background-secondary)] px-[var(--pad)] py-14 md:py-16">
-        <div className="rk-landing-max w-full">
-          <FooterBody />
-        </div>
+      <div className="flex flex-1 flex-col justify-end">
+        <FooterBody />
       </div>
     </footer>
   )
