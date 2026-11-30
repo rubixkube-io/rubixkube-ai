@@ -40,3 +40,12 @@
   [headers.values]
     Access-Control-Allow-Origin = "*"
     Cache-Control = "public, max-age=300"
+
+# Kepler's OAuth client ID is this document's URL (MCP Client ID Metadata Documents). Sign-in
+# servers fetch it to learn Kepler's name and allowed redirects, so it is served as JSON with a
+# short cache: a change to the redirects reaches them within the hour.
+[[headers]]
+  for = "/kepler/oauth/client.json"
+  [headers.values]
+    Content-Type = "application/json"
+    Cache-Control = "public, max-age=3600"
