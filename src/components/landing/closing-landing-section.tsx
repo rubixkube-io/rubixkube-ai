@@ -10,7 +10,7 @@ import { cn } from '@/lib/utils'
 import { Reveal } from './reveal'
 
 const ASK_PROMPT = encodeURIComponent(
-  'Tell me about RubixKube (rubixkube.ai) — what it does, how it helps SRE teams, and whether it would be a good fit for improving my incident management and reliability workflows.',
+  'What is RubixKube (rubixkube.ai)? Explain what its AI SRE does during an incident, how Kepler and Hubble fit in, who it is for, and how to try it. Read https://rubixkube.ai/llms.txt first.',
 )
 
 const askAiLinks = [
