@@ -116,7 +116,7 @@ export function PrivacyPageClient() {
           className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 font-[family-name:var(--font-figtree)] text-[15px] text-[var(--mid)]"
         >
           <span>Effective Date: June 25, 2025</span>
-          <span>Last Updated: November 27, 2026</span>
+          <span>Last Updated: December 1, 2026</span>
         </div>
 
         {/* Quick Navigation */}
