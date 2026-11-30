@@ -109,8 +109,8 @@ html[data-theme='dark'] .rk-ft {
 /* Headings sit on the logo's line (both 20px tall); links start on the tagline's line. */
 .rk-ft-col h3 {
   margin: 0 0 18px;
-  font: 400 11px/20px var(--font-mono);
-  letter-spacing: 0.14em;
+  font: 300 15px/20px var(--font-mono);
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ft-text-3);
 }
