@@ -24,6 +24,7 @@ export const TITLE_LIVE = {
 /** After launch the nav points at what someone about to install wants; the page's own sections are a scroll away */
 export const NAV_LIVE = [
   { href: '#days', label: 'Journey' },
+  { href: '#tutorials', label: 'Tutorials' },
   { href: DOCS_URL, label: 'Docs' },
   { href: '#pricing', label: 'Pricing' },
 ] as const

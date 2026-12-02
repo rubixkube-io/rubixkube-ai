@@ -3,7 +3,7 @@
 import { useMemo } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
-import { ArrowRight, ArrowUpRight, BookOpen, Cable, LayoutList, Terminal } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, BookOpen, Cable, LayoutList, Play, Terminal } from 'lucide-react'
 import { Navbar } from '@/components/navbar'
 import { PageHero } from '@/components/page-hero'
 import { Footer } from '@/components/footer'
@@ -13,6 +13,7 @@ import { siteLink, siteLinkArrow } from '@/lib/site-ui'
 import { USE_CASES } from '@/data/solutions'
 import { compareGroups, compareToolName } from '@/lib/reference-nav'
 import type { ReferenceGuideListItem } from './types'
+import { isKeplerTutorial, type KeplerTutorial } from '@/lib/kepler-tutorials'
 
 const DOCS = 'https://docs.rubixkube.ai'
 
@@ -125,6 +126,36 @@ function Section({
   )
 }
 
+/** A Kepler tutorial: the video's cover with its length, then its number, name and line */
+function TutorialCard({ tutorial: t }: { tutorial: KeplerTutorial }) {
+  return (
+    <Link href={t.href} className="group block">
+      <span className="relative block aspect-video overflow-hidden rounded-xl bg-[var(--panel)] ring-1 ring-[var(--rule)]">
+        {t.image && (
+          <Image
+            src={t.image}
+            alt=""
+            fill
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw"
+            className="object-cover transition-transform duration-700 group-hover:scale-[1.02]"
+          />
+        )}
+        {t.duration && (
+          <span className="absolute right-2.5 bottom-2.5 inline-flex h-7 items-center gap-1.5 rounded-md bg-black/70 px-2 font-[family-name:var(--font-mono)] text-[12px] text-white">
+            <Play className="h-3 w-3 fill-current" aria-hidden />
+            {t.duration}
+          </span>
+        )}
+      </span>
+      <span className={`${mono} mt-4 block`}>{t.number}</span>
+      <span className="mt-1.5 block font-[family-name:var(--font-figtree)] text-[17px] font-semibold leading-[1.3] tracking-[-0.01em] text-balance text-[var(--ink)]">
+        {t.name}
+      </span>
+      {t.line && <span className="rk-section-body mt-2 line-clamp-3 block text-[15px] text-[var(--mid)]">{t.line}</span>}
+    </Link>
+  )
+}
+
 function Go({ href, className, children }: { href: string; className?: string; children: React.ReactNode }) {
   return isExternal(href) ? (
     <a href={href} target="_blank" rel="noopener noreferrer" className={className}>
@@ -141,11 +172,20 @@ function Go({ href, className, children }: { href: string; className?: string; c
  * Resources: the docs, then a few of each kind of page on the site (learn, compare, use cases),
  * each with a link to all of them, then the blog and where to get help.
  */
-export function ResourcesPageClient({ guides, posts }: { guides: ReferenceGuideListItem[]; posts: ResourcePost[] }) {
+export function ResourcesPageClient({
+  guides,
+  posts,
+  tutorials,
+}: {
+  guides: ReferenceGuideListItem[]
+  posts: ResourcePost[]
+  tutorials: KeplerTutorial[]
+}) {
   const { learn, compare, useCases } = useMemo(() => {
     const byTitle = new Map(guides.filter((g) => g.category === 'use-case').map((g) => [g.title.toLowerCase(), g]))
     return {
-      learn: guides.filter((g) => ['learn', 'glossary', 'guide', 'tools'].includes(g.category)),
+      // the Kepler tutorials have a section of their own below
+      learn: guides.filter((g) => ['learn', 'glossary', 'guide', 'tools'].includes(g.category) && !isKeplerTutorial(g.slug)),
       compare: compareGroups(guides),
       // the first use cases in their set order, the ones with a page of their own
       useCases: USE_CASES.flatMap((u) => byTitle.get(u.title.toLowerCase()) ?? []).slice(0, 4),
@@ -206,6 +246,23 @@ export function ResourcesPageClient({ guides, posts }: { guides: ReferenceGuideL
                 </ul>
               </div>
             </div>
+          </Section>
+        )}
+
+        {tutorials.length > 0 && (
+          <Section
+            label="Kepler tutorials"
+            title="Learn Kepler in five short videos."
+            line="Each tutorial is a video of about a minute, with the steps written out below it."
+            more={{ title: 'About Kepler', href: '/kepler' }}
+          >
+            <ol className="m-0 grid list-none grid-cols-1 gap-x-6 gap-y-12 p-0 sm:grid-cols-2 lg:grid-cols-5">
+              {tutorials.map((t) => (
+                <li key={t.href} className="m-0 p-0">
+                  <TutorialCard tutorial={t} />
+                </li>
+              ))}
+            </ol>
           </Section>
         )}
 
