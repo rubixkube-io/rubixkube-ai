@@ -33,6 +33,7 @@ brand: RubixKube | AI SRE
 https://rubixkube.ai/llms-full.txt | Extended LLM corpus: long-form plain text per core route + supplementary Q&A (single fetch; pair with this file)
 https://rubixkube.ai/            | Homepage: what RubixKube is, the AI SRE; incidents, RCAs with evidence, proposed fixes, modes
 https://rubixkube.ai/compare     | Comparisons: the best AI SRE tools in 2026, alternatives to Resolve AI, Cleric and Traversal, and RubixKube vs each tool
+https://rubixkube.ai/learn       | Learn: the Kepler tutorials (five short videos with written steps) and guides to the ideas behind an AI SRE
 https://rubixkube.ai/learn/what-is-an-ai-sre | What an AI SRE is, how it differs from AIOps and observability, and how to choose one
 https://rubixkube.ai/platform    | Products: RubixKube Console, Hubble (on-call), Kepler (the IDE for operations, a desktop app) and Rubix CLI; less noise, the cause in minutes, coverage across the stack
 https://rubixkube.ai/hubble      | Hubble by RubixKube: on-call rosters, escalation with timers, acknowledgements, contact rules, phone app, Slack

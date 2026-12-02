@@ -1,34 +1,30 @@
+import Link from 'next/link'
 import type { KeplerTutorial } from '@/lib/kepler-tutorials'
 
-/** The five Kepler tutorials as cards. Each one opens its learn page, with the video and the steps. */
+/** One slim row that points to the Kepler tutorials: each one by name, and the series on /learn */
 export function Tutorials({ tutorials }: { tutorials: KeplerTutorial[] }) {
   if (!tutorials.length) return null
   return (
-    <section className="sect tutorials" id="tutorials">
-      <div className="sect-head">
-        <h2>
-          Learn Kepler in five minutes.<span>One short video at a time.</span>
-        </h2>
-        <p>Each tutorial shows one part of Kepler on a real stack, with the steps written out below the video.</p>
+    <section className="tutlinks" id="tutorials" aria-label="Kepler tutorials">
+      <div className="in">
+        <p>
+          <b>Kepler tutorials</b>
+          <span>Five videos, about a minute each.</span>
+        </p>
+        <ol>
+          {tutorials.map((t) => (
+            <li key={t.href}>
+              <Link href={t.href}>
+                <i>{t.number}</i>
+                {t.name}
+              </Link>
+            </li>
+          ))}
+        </ol>
+        <Link className="all" href="/learn">
+          All tutorials <span aria-hidden="true">→</span>
+        </Link>
       </div>
-      <ol className="tut">
-        {tutorials.map((t) => (
-          <li key={t.href}>
-            <a href={t.href}>
-              <span className="cover">
-                {t.image && (
-                  // eslint-disable-next-line @next/next/no-img-element -- Sanity already sizes it to 800x450
-                  <img src={t.image} alt="" width={800} height={450} loading="lazy" />
-                )}
-                {t.duration && <span className="time">{t.duration}</span>}
-              </span>
-              <span className="num">{t.number}</span>
-              <b>{t.name}</b>
-              {t.line && <span className="line">{t.line}</span>}
-            </a>
-          </li>
-        ))}
-      </ol>
     </section>
   )
 }

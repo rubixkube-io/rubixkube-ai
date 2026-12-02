@@ -14,7 +14,7 @@ import type { KeplerTutorial } from '@/lib/kepler-tutorials'
 
 /** The /kepler launch page. Before 20 November it counts down and collects emails; from then on it offers the
  *  download. `serverNow` is the time the page was rendered, so the first render matches the server's.
- *  `tutorials` are the Kepler tutorial pages, shown after the cards. */
+ *  `tutorials` are the Kepler tutorial pages, linked in one row after the cards. */
 export function KeplerLaunch({ serverNow, tutorials }: { serverNow: number; tutorials: KeplerTutorial[] }) {
   const { live, left } = useLaunch(serverNow)
   return (
