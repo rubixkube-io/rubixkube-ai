@@ -574,3 +574,17 @@
 @media (min-width:761px){
   .kl .hero .lead,.kl .hero.rise .lead{align-self:center;padding-top:0;padding-bottom:calc(2 * var(--bar-pad) + var(--mark))}
 }
+
+/* Tutorials: one slim row after the cards that names each tutorial and links to the series on /learn */
+/* it takes half of the space under the cards, so the gap above and below it matches */
+.kl .tutlinks{margin-top:calc(-1 * clamp(48px,7vw,90px));padding:0 var(--gut) clamp(48px,7vw,90px)}
+.kl .tutlinks .in{display:flex;align-items:center;gap:14px 32px;flex-wrap:wrap;padding:18px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.kl .tutlinks p{display:flex;flex-direction:column;gap:2px;font-size:13.5px;color:var(--ink-3)}
+.kl .tutlinks p b{font:500 16px/1.2 var(--display);letter-spacing:-0.01em;color:var(--ink)}
+.kl .tutlinks ol{list-style:none;flex:1;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px}
+.kl .tutlinks ol a{text-decoration:none;color:var(--ink-2);transition:color 120ms var(--ease)}
+.kl .tutlinks ol a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--ghost)}
+.kl .tutlinks i{font:400 11.5px var(--mono);font-style:normal;color:var(--accent);margin-right:6px}
+.kl .tutlinks .all{font-size:14px;font-weight:500;text-decoration:none;color:var(--accent);white-space:nowrap}
+.kl .tutlinks .all:hover{text-decoration:underline;text-underline-offset:4px}
+@media (max-width:760px){.kl .tutlinks ol{flex-basis:100%;flex-direction:column;gap:10px}}

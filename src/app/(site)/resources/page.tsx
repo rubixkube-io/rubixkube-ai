@@ -5,6 +5,7 @@ import { ResourcesPageClient } from './resources-page-client'
 import type { ReferenceGuideListItem } from './types'
 import { webPageJsonLd } from '@/components/structured-data'
 import { urlFor } from '@/lib/sanity.client'
+import { KEPLER_TUTORIAL_SLUGS, KEPLER_TUTORIALS_QUERY, keplerTutorials } from '@/lib/kepler-tutorials'
 
 type PostRow = { title: string; slug: string; excerpt?: string; publishedAt?: string; image: { asset: { _ref: string } } }
 
@@ -42,9 +43,10 @@ const LATEST_POSTS_QUERY = `*[_type == "post" && defined(slug.current) && define
 }`
 
 export default async function ResourcesPage() {
-  const [{ data }, { data: postRows }] = await Promise.all([
+  const [{ data }, { data: postRows }, { data: tutorialRows }] = await Promise.all([
     sanityFetch({ query: NAV_GUIDES_QUERY }),
     sanityFetch({ query: LATEST_POSTS_QUERY }),
+    sanityFetch({ query: KEPLER_TUTORIALS_QUERY, params: { slugs: [...KEPLER_TUTORIAL_SLUGS] } }),
   ])
   const guides = (data ?? []) as ReferenceGuideListItem[]
   const posts = ((postRows ?? []) as PostRow[]).map((p) => ({
@@ -63,7 +65,7 @@ export default async function ResourcesPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd) }}
       />
-      <ResourcesPageClient guides={guides} posts={posts} />
+      <ResourcesPageClient guides={guides} posts={posts} tutorials={keplerTutorials(tutorialRows)} />
     </>
   )
 }

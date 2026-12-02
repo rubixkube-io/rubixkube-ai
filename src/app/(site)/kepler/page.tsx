@@ -1,6 +1,8 @@
 import { Metadata } from 'next'
 import { webPageJsonLd } from '@/components/structured-data'
 import { KeplerLaunch } from './_launch/kepler-launch'
+import { sanityFetch } from '@/sanity/lib/live'
+import { KEPLER_TUTORIAL_SLUGS, KEPLER_TUTORIALS_QUERY, keplerTutorials } from '@/lib/kepler-tutorials'
 import './kepler.css'
 
 const title = 'Kepler: the IDE for operations | By RubixKube'
@@ -17,11 +19,12 @@ export const metadata: Metadata = {
 
 const pageJsonLd = webPageJsonLd({ name: title, description, url: 'https://rubixkube.ai/kepler' })
 
-export default function KeplerPage() {
+export default async function KeplerPage() {
+  const { data } = await sanityFetch({ query: KEPLER_TUTORIALS_QUERY, params: { slugs: [...KEPLER_TUTORIAL_SLUGS] } })
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd) }} />
-      <KeplerLaunch serverNow={Date.now()} />
+      <KeplerLaunch serverNow={Date.now()} tutorials={keplerTutorials(data)} />
     </>
   )
 }

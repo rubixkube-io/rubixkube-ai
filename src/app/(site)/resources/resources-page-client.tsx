@@ -13,6 +13,8 @@ import { siteLink, siteLinkArrow } from '@/lib/site-ui'
 import { USE_CASES } from '@/data/solutions'
 import { compareGroups, compareToolName } from '@/lib/reference-nav'
 import type { ReferenceGuideListItem } from './types'
+import { isKeplerTutorial, type KeplerTutorial } from '@/lib/kepler-tutorials'
+import { KeplerTutorialCard } from '@/components/kepler-tutorial-card'
 
 const DOCS = 'https://docs.rubixkube.ai'
 
@@ -141,11 +143,20 @@ function Go({ href, className, children }: { href: string; className?: string; c
  * Resources: the docs, then a few of each kind of page on the site (learn, compare, use cases),
  * each with a link to all of them, then the blog and where to get help.
  */
-export function ResourcesPageClient({ guides, posts }: { guides: ReferenceGuideListItem[]; posts: ResourcePost[] }) {
+export function ResourcesPageClient({
+  guides,
+  posts,
+  tutorials,
+}: {
+  guides: ReferenceGuideListItem[]
+  posts: ResourcePost[]
+  tutorials: KeplerTutorial[]
+}) {
   const { learn, compare, useCases } = useMemo(() => {
     const byTitle = new Map(guides.filter((g) => g.category === 'use-case').map((g) => [g.title.toLowerCase(), g]))
     return {
-      learn: guides.filter((g) => ['learn', 'glossary', 'guide', 'tools'].includes(g.category)),
+      // the Kepler tutorials have a section of their own below
+      learn: guides.filter((g) => ['learn', 'glossary', 'guide', 'tools'].includes(g.category) && !isKeplerTutorial(g.slug)),
       compare: compareGroups(guides),
       // the first use cases in their set order, the ones with a page of their own
       useCases: USE_CASES.flatMap((u) => byTitle.get(u.title.toLowerCase()) ?? []).slice(0, 4),
@@ -206,6 +217,23 @@ export function ResourcesPageClient({ guides, posts }: { guides: ReferenceGuideL
                 </ul>
               </div>
             </div>
+          </Section>
+        )}
+
+        {tutorials.length > 0 && (
+          <Section
+            label="Kepler tutorials"
+            title="Learn Kepler in five short videos."
+            line="Each tutorial is a video of about a minute, with the steps written out below it."
+            more={{ title: 'About Kepler', href: '/kepler' }}
+          >
+            <ol className="m-0 grid list-none grid-cols-1 gap-x-6 gap-y-12 p-0 sm:grid-cols-2 lg:grid-cols-5">
+              {tutorials.map((t) => (
+                <li key={t.href} className="m-0 p-0">
+                  <KeplerTutorialCard tutorial={t} />
+                </li>
+              ))}
+            </ol>
           </Section>
         )}
 

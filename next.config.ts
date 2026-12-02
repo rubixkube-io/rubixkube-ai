@@ -29,7 +29,6 @@ const nextConfig: NextConfig = {
       { source: '/legal', destination: '/legal/privacy', permanent: true },
       { source: '/privacy', destination: '/legal/privacy', permanent: true },
       { source: '/glossary', destination: '/resources', permanent: true },
-      { source: '/learn', destination: '/resources', permanent: true },
       { source: '/use-case', destination: '/solutions?type=use-case', permanent: true },
       { source: '/products/kepler', destination: '/kepler', permanent: true },
       { source: '/slack', destination: 'https://docs.rubixkube.ai/integrations/slack', permanent: true },

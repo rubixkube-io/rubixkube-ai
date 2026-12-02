@@ -16,6 +16,9 @@ import { ArrowRight, Check, X, Minus, ChevronDown, Play } from 'lucide-react'
 import { ShareLinks } from '@/components/blog/share-links'
 import { splitTitle } from '@/lib/title-split'
 
+/** Kinds of reference page that have their own page listing them */
+const CATEGORY_INDEX = new Set(['learn', 'compare'])
+
 type PortableTextValue = NonNullable<ComponentProps<typeof PortableText>['value']>
 
 /* ─────────────────────────────────────────────
@@ -802,7 +805,14 @@ export function ReferencePageClient({ page }: { page: ReferencePage }) {
             <nav className="mb-8 flex items-center gap-2 font-[family-name:var(--font-mono)] text-[13px] font-light text-[var(--mid)]">
               <Link href="/" className="transition-colors hover:text-[var(--ink)]">Home</Link>
               <span className="text-[var(--faint)]">/</span>
-              <span className="text-[var(--ink)]">{page.categoryLabel}</span>
+              {/* the kinds of page that have a page listing them link back to it */}
+              {CATEGORY_INDEX.has(page.category) ? (
+                <Link href={`/${page.category}`} className="text-[var(--ink)] transition-colors hover:text-[var(--blue)]">
+                  {page.categoryLabel}
+                </Link>
+              ) : (
+                <span className="text-[var(--ink)]">{page.categoryLabel}</span>
+              )}
             </nav>
             <h1 className="rk-section-title m-0 max-w-[34ch] text-[clamp(2rem,3.6vw,3.4rem)] leading-[1.1]">
               {/* the accent phrase from Sanity in blue, in the title's own font; without one, the part
