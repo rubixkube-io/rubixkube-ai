@@ -79,7 +79,8 @@ export function PrivacyPageClient() {
     ["Support", "Answer your questions and fix problems you report", "Contract"],
     ["Billing and tax", "Take payments and issue GST invoices", "Contract and legal obligation"],
     ["Security", "Protect accounts and the service, and investigate misuse", "Legitimate interests"],
-    ["Product analytics", "See which parts of the console are used, so we know what to improve", "Legitimate interests in the console; your consent on our website"],
+    ["Product analytics", "See which parts of the console are used, so we know what to improve", "Legitimate interests in the console"],
+    ["Website visits", "Count visits to our website by page, by the site or campaign that brought them, and by country, so we know which of our work reaches people", "Legitimate interests for these counts; your consent for cookies and session recordings"],
     ["News and updates", "Send product news if you sign up for it", "Consent, and you can unsubscribe at any time"],
   ]
 
@@ -116,7 +117,7 @@ export function PrivacyPageClient() {
           className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 font-[family-name:var(--font-figtree)] text-[15px] text-[var(--mid)]"
         >
           <span>Effective Date: June 25, 2025</span>
-          <span>Last Updated: December 1, 2026</span>
+          <span>Last Updated: December 4, 2026</span>
         </div>
 
         {/* Quick Navigation */}
@@ -195,7 +196,9 @@ export function PrivacyPageClient() {
                   <ul className={listText}>
                     <li>IP address and browser, in our security logs</li>
                     <li>In the console: which pages and features you use, and session recordings with all text and typing hidden</li>
-                    <li>On our website: page views, counted without cookies until you accept them</li>
+                    <li>On our website: the pages you open, the site or campaign link that brought you, and your country, counted without cookies. We use your IP address only to find your country and to count you once a day, and we do not keep it</li>
+                    <li>On our website, if you accept cookies: how you move around the site, and session recordings with all typing hidden</li>
+                    <li>When you click from our website into the console: the campaign link and the site that brought you, so we know where sign-ups come from</li>
                   </ul>
                 </div>
                 <div className={ruledRow}>
