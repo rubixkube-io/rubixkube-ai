@@ -2,6 +2,10 @@
 // Same project as the console, so a visitor here is the same person after they sign up there:
 // PostHog's cookie is shared across rubixkube.ai subdomains.
 import posthog from 'posthog-js'
+import { passVisitSourceToConsole } from '@/lib/visit-source'
+
+// in every build, with or without analytics: the console keeps it for the sign-up
+passVisitSourceToConsole()
 
 // The project token is public: it can only send events. The env var overrides it.
 const TOKEN =

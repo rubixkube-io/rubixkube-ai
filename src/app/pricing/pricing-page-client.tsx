@@ -16,7 +16,7 @@ import { cn } from '@/lib/utils'
 import { rkMono10 } from '@/lib/landing-responsive-type'
 import { pricingFaqItems } from '@/data/pricing-faq'
 import { outlineBlueAccentMd } from '@/lib/outline-blue-cta'
-import { siteButtonCalendly, siteLink, siteLinkArrow } from '@/lib/site-ui'
+import { siteButton, siteButtonCalendly, siteLink, siteLinkArrow } from '@/lib/site-ui'
 import { BillingToggle } from '@/components/ui/billing-toggle'
 import { ThemedImage } from '@/components/console-shot'
 
@@ -184,9 +184,15 @@ export function PricingPageClient() {
                       </a>
                     </Button>
                   ) : tier.cta === 'primary' ? (
-                    <CalendlyBooking url={CALENDLY} className={cn(siteButtonCalendly, '!w-full')}>
-                      Contact us
-                    </CalendlyBooking>
+                    // Business is bought in the console: sign-up opens its payment with this billing period
+                    <a
+                      href={`https://console.rubixkube.ai/signup?plan=business&interval=${isAnnual ? 'yearly' : 'monthly'}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={cn(siteButton, 'w-full')}
+                    >
+                      Start with Business
+                    </a>
                   ) : (
                     <CalendlyBooking url={CALENDLY} variant="outline" className={cn('h-12 w-full', outlineBlueAccentMd)}>
                       Contact us
