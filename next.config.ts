@@ -35,6 +35,9 @@ const nextConfig: NextConfig = {
       // The Kepler app's Help menu links here, so the invite can change without an app release.
       // Not permanent: browsers must not cache it.
       { source: '/discord', destination: 'https://discord.gg/HTHkEU7YTj', permanent: false },
+      // Kepler's Report a Problem opens the server's feedback forum. A visitor who isn't in the
+      // server sees Discord's join screen first. Swap for an invite made on that channel if needed.
+      { source: '/discord/feedback', destination: 'https://discord.com/channels/1516724343004991539/1523695924931596492', permanent: false },
       { source: '/feed', destination: '/blog', permanent: true },
     ]
   },
