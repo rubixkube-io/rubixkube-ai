@@ -80,6 +80,24 @@
       }
     },
     {
+      "id": "0.2.4-cli",
+      "title": "Kepler CLI",
+      "content_text": "Chat with Kepler from any terminal, on the same chats and sign-in as this app.\n- Run kepler in any folder. An approval answered in one window clears in the other.\n- War rooms list their members under the input, and /panes gives each its own pane.\n- The CLI uses the agent this app runs, so keep the app installed.",
+      "image": "0.2.4/cli.webp",
+      "date_published": "2026-12-09T04:30:00Z",
+      "_kepler": {
+        "placement": "whats_new",
+        "version": "0.2.4",
+        "order": 1,
+        "image_alt": "Kepler CLI asking to create a Terraform file",
+        "action": {
+          "kind": "settings",
+          "section": "experiments",
+          "label": "Install Kepler CLI"
+        }
+      }
+    },
+    {
       "id": "pro-welcome",
       "title": "Welcome to Kepler Pro",
       "content_text": "War rooms, automations, remote access, channels, topology and hosted models are on. Your usage and invoices are in Settings, Plan & Usage.",
