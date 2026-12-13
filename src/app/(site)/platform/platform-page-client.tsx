@@ -386,6 +386,13 @@ export function PlatformPageClient() {
                   </div>
                 ))}
               </div>
+              <p className="rk-section-body mt-6 text-[15px] text-[var(--mid)]">
+                Hosted by us or self-hosted on Enterprise, and Rubix only reads until you allow more.{' '}
+                <Link href="/security" className={`${siteLink} text-[15px]`}>
+                  How we keep it safe
+                  <ArrowRight className={siteLinkArrow} aria-hidden />
+                </Link>
+              </p>
             </div>
             <Backdrop className="h-[300px] sm:h-[380px]">
               <div className="absolute inset-0" style={fadeBottom}>

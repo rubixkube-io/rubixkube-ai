@@ -9,7 +9,7 @@ import { PageHero } from '@/components/page-hero'
 import { Footer } from '@/components/footer'
 import { ClosingCTA } from '@/components/closing-cta'
 import { fadeUpVariants, staggerContainer } from '@/lib/animations'
-import { Mail, MapPin, Check } from 'lucide-react'
+import { Mail, MapPin, Check, Shield } from 'lucide-react'
 import { CALENDLY_DEMO_URL } from '@/lib/calendly-demo-url'
 import { siteButton } from '@/lib/site-ui'
 
@@ -69,6 +69,15 @@ export function ContactPageClient() {
       accent: 'bg-[var(--bg)] text-[var(--ink)] ring-1 ring-[var(--rule)]',
     },
     {
+      id: 'security',
+      icon: Shield,
+      label: 'Security',
+      description: 'Self-hosting, questionnaires, ISO details, or a data question before you sign.',
+      contact: 'security@rubixkube.ai',
+      href: 'mailto:security@rubixkube.ai',
+      accent: 'bg-[var(--bg)] text-[var(--ink)] ring-1 ring-[var(--rule)]',
+    },
+    {
       icon: MapPin,
       label: 'Office',
       description: 'RubixKube Intelligence Private Limited',
@@ -114,6 +123,7 @@ export function ContactPageClient() {
               {contactMethods.map((method) => (
                 <motion.a
                   key={method.label}
+                  id={'id' in method ? method.id : undefined}
                   href={method.href}
                   variants={fadeUpVariants}
                   className="group flex items-start gap-4 rounded-2xl bg-[var(--panel)] p-5 ring-1 ring-[var(--rule)]"

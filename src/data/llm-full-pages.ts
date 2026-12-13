@@ -38,6 +38,17 @@ RubixKube is positioned as complementary to existing observability vendors. Cust
 The visible FAQ on /pricing explains investigations and environments, what happens at the investigation limit, using Hubble on its own, and how far Rubix may change infrastructure (Observe, Assist or Auto). FAQPage JSON-LD on that route matches those visible questions and answers.`,
   },
   {
+    url: 'https://rubixkube.ai/security',
+    heading: 'Security',
+    body: `RubixKube is certified to ISO/IEC 27001:2022. It runs as a hosted service, or in the customer's own environment on Enterprise. On the hosted service, a small observer runs in the customer's Kubernetes cluster, cloud account or server; nothing connects in to it, and it opens two outbound connections to RubixKube.
+
+Rubix works in one of three modes. Observe only reads. Assist asks before every change. Auto makes changes but still asks before anything destructive, such as delete, scale or restart. New organizations start in Observe and Auto stays off until an admin turns it on. If nobody answers an approval in time, the change does not run. On Business and Enterprise, hooks can block a change even in Auto. Every tool call Rubix makes is listed in Settings > Activity.
+
+Data is encrypted in transit (TLS) and at rest, with extra encryption for stored keys and tokens. Each organization sees only its own data. Staff access to production is read-only by default. Observers never send secret values and mask emails, card numbers, bank numbers and IP addresses. Raw data from customer systems is kept 30 days. After a deletion request or the end of a contract, data leaves live systems within 30 days and backups within 35 days.
+
+By default Rubix uses Google Gemini models through Vertex AI; Business and Enterprise can use their own model provider. On Business and Enterprise, customer data is never used to train or tune any model other customers use. On the free Individual plan, content may be used to train RubixKube's own models. Kepler, the desktop app, runs on the user's machine with their own credentials, and with a local model nothing leaves the laptop. Security questions and questionnaires: security@rubixkube.ai.`,
+  },
+  {
     url: 'https://rubixkube.ai/about',
     heading: 'About',
     body: `The about narrative ties the company to operator experience: infrastructure complexity that outpaces dashboards, on-call load, and the gap between raw telemetry and decisions that protect revenue and trust. RubixKube is presented as the reliability layer that makes systems more self-healing and legible to both engineers and leadership.

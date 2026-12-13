@@ -22,7 +22,7 @@ export const homepageFaqItems = [
   },
   {
     q: 'What is autonomous remediation and is it safe for production?',
-    a: 'Autonomous remediation means the system can detect a problem, diagnose it, and apply a fix without a human doing the manual work. RubixKube makes this safe through configurable guardrails: you set policies for what can be automated, what needs approval, and what gets escalated. Every action is explainable, auditable, and reversible. Nothing changes in your infrastructure without your rules being followed.',
+    a: 'Autonomous remediation means the system can detect a problem, diagnose it, and apply a fix without a human doing the manual work. RubixKube makes this safe through configurable guardrails: you set policies for what can be automated, what needs approval, and what gets escalated. New organizations start in Observe, where Rubix only reads. In Assist it asks before every change, and in Auto it still asks before anything destructive. Every call Rubix makes is recorded. See https://rubixkube.ai/security.',
   },
   {
     q: 'How do I stop the same incidents from recurring?',
@@ -43,6 +43,10 @@ export const homepageFaqItems = [
   {
     q: 'Does RubixKube work with Kubernetes, AWS, GCP, and my existing tools?',
     a: 'Yes. RubixKube integrates with Kubernetes, AWS, GCP, and connects to tools you already use: Datadog, Grafana, OpenTelemetry, PagerDuty, Jira, Slack, GitHub, and more. It reads from your existing observability stack — no new agents to deploy, no new dashboards to learn. You get intelligence on day one without ripping out anything.',
+  },
+  {
+    q: 'Is RubixKube secure, and can I self-host it?',
+    a: 'RubixKube is ISO/IEC 27001:2022 certified, and you can run it in your own environment on Enterprise. Data is encrypted in transit and at rest, each organization sees only its own data, and secret values are never collected. Rubix only reads until you allow more. Details are at https://rubixkube.ai/security.',
   },
   {
     q: 'How do I improve reliability without hiring more engineers?',

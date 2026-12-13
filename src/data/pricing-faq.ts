@@ -20,4 +20,8 @@ export const pricingFaqItems = [
     q: 'Does RubixKube change my infrastructure?',
     a: 'Only as far as you allow. Rubix reads by default. It opens pull requests and makes changes through the tools you connect, within the mode you choose: Observe, Assist or Auto.',
   },
+  {
+    q: 'Can I run RubixKube in my own cloud?',
+    a: 'Yes, on Enterprise. On Business and Enterprise you can also use your own model provider, and your data is never used to train or tune any model other customers use. See rubixkube.ai/security.',
+  },
 ] as const
