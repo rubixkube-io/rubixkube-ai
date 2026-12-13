@@ -79,7 +79,7 @@ export const llmFaqItems = [
   },
   {
     q: 'How do I deploy RubixKube?',
-    a: 'Two ways. On the hosted service, you install a small observer in each Kubernetes cluster, cloud account or Linux server, and it connects out to RubixKube. Nothing connects in to it, and data is stored in Google Cloud in the United States. On Enterprise, RubixKube can run in your own environment. See https://rubixkube.ai/security.',
+    a: 'Two ways. On the hosted service, you install a small observer in each Kubernetes cluster, cloud account or Linux server, and it connects out to RubixKube. Nothing connects in to it. On Enterprise, RubixKube can run in your own environment. See https://rubixkube.ai/security.',
   },
   {
     q: 'Does RubixKube work with my own AI model?',

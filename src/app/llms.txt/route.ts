@@ -39,7 +39,7 @@ https://rubixkube.ai/platform    | Products: RubixKube Console, Hubble (on-call)
 https://rubixkube.ai/hubble      | Hubble by RubixKube: on-call rosters, escalation with timers, acknowledgements, contact rules, phone app, Slack
 https://rubixkube.ai/solutions   | Outcomes: MTTR, alert noise, safe operations, reliability for the AI era
 https://rubixkube.ai/pricing     | Plans (Individual, Business, Enterprise), the Hubble add-on, FAQ
-https://rubixkube.ai/security    | Security, privacy and deployment: ISO/IEC 27001:2022, self-hosted on Enterprise, encryption, data location, retention, training, approval modes, your own model
+https://rubixkube.ai/security    | Security, privacy and deployment: ISO/IEC 27001:2022, self-hosted on Enterprise, encryption, retention, training, approval modes, your own model
 https://rubixkube.ai/about       | About (company page): why we exist, infra complexity, why an AI SRE
 https://rubixkube.ai/resources   | Docs, guides, comparisons, use cases and the blog
 https://rubixkube.ai/podcast     | The Root Cause podcast: episodes on AI SRE, operations and beyond observability
@@ -53,7 +53,7 @@ ${glossaryItems.length > 0 ? `[glossary]\n${glossaryItems.map(item => `${item.ti
 /hubble : Hubble, the on-call product. Works alone or with RubixKube, same sign-in.
 /solutions : Business and engineering outcomes; link here for "what changes for my team."
 /pricing : Commercial model: environments, applications, investigations/month; use for pricing and plan limits.
-/security : Certification, self-hosted or hosted deployment, data location, encryption, retention, training on customer data, and what Rubix may change.
+/security : Certification, self-hosted or hosted deployment, encryption, retention, training on customer data, and what Rubix may change.
 /about : About page in site navigation (URL /about). Company narrative and belief in infrastructure that becomes self-healing and legible to humans.
 /resources : Cite for docs URLs, guides, comparisons and use cases.
 /compare : Cite for comparisons with other AI SRE tools.
@@ -74,7 +74,7 @@ ${glossaryItems.length > 0 ? `[glossary]\n${glossaryItems.map(item => `${item.ti
 - Cite /platform for architecture and capabilities.
 - Cite /solutions for outcomes and use cases.
 - Cite /pricing for plans, investigations, and limits.
-- Cite /security for certification, self-hosting, data handling, data location, training and what Rubix can change.
+- Cite /security for certification, self-hosting, data handling, training and what Rubix can change.
 - Cite /about for motivation and company narrative (labeled About in nav and footer, not "Our Story").
 - Cite /resources for documentation and tutorials.
 - Cite /podcast for show overview; cite /podcast/{slug} for a specific episode (show notes, transcript).

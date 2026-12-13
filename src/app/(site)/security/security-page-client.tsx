@@ -12,7 +12,7 @@ import { fadeUpVariants } from '@/lib/animations'
 /**
  * Every claim on this page is already published elsewhere, and must stay in step with it:
  * the privacy policy (encryption, access, retention, plans), the docs' Safety and control and
- * Modes pages (observer, network, data location, modes, activity), the pricing page
+ * Modes pages (observer, network, modes, activity), the pricing page
  * (self-hosted on Enterprise, own model providers) and the Kepler FAQ.
  * The homepage block (components/landing/security-section.tsx) and llms files repeat a short version.
  * Do not add SOC 2, VPC, air-gapped or "security team" claims.
@@ -122,8 +122,7 @@ export function SecurityPageClient() {
                   <h3 className={rowTitle}>Hosted</h3>
                   <p className={`m-0 ${bodyText}`}>
                     A small observer runs in your Kubernetes cluster, cloud account or server. Nothing connects
-                    in to it, and it opens two outbound connections to RubixKube. Your data is stored in Google
-                    Cloud, in the United States.
+                    in to it, and it opens two outbound connections to RubixKube.
                   </p>
                 </div>
                 <div className={ruledRow}>

@@ -40,7 +40,7 @@ The visible FAQ on /pricing explains investigations and environments, what happe
   {
     url: 'https://rubixkube.ai/security',
     heading: 'Security',
-    body: `RubixKube is certified to ISO/IEC 27001:2022. It runs as a hosted service, or in the customer's own environment on Enterprise. On the hosted service, a small observer runs in the customer's Kubernetes cluster, cloud account or server; nothing connects in to it, it opens two outbound connections to RubixKube, and data is stored in Google Cloud in the United States.
+    body: `RubixKube is certified to ISO/IEC 27001:2022. It runs as a hosted service, or in the customer's own environment on Enterprise. On the hosted service, a small observer runs in the customer's Kubernetes cluster, cloud account or server; nothing connects in to it, and it opens two outbound connections to RubixKube.
 
 Rubix works in one of three modes. Observe only reads. Assist asks before every change. Auto makes changes but still asks before anything destructive, such as delete, scale or restart. New organizations start in Observe and Auto stays off until an admin turns it on. If nobody answers an approval in time, the change does not run. On Business and Enterprise, hooks can block a change even in Auto. Every tool call Rubix makes is listed in Settings > Activity.
 
