@@ -61,15 +61,15 @@ export const llmFaqItems = [
   /* ── Safety & trust ──────────────────────────────────────────── */
   {
     q: 'Does RubixKube make changes to production without human approval?',
-    a: 'By default, RubixKube watches, analyzes, and recommends—your team decides what executes. Where you choose to enable autonomous actions, every workflow passes through configurable guardrails and approval gates so changes match your organization\'s policies.',
+    a: 'Not unless an admin allows it. New organizations start in Observe, where Rubix only reads, and Auto stays off until an admin turns it on. In Assist, Rubix asks before every change. In Auto, it makes changes but still asks before anything destructive, such as delete, scale or restart. If nobody answers an approval in time, the change does not run. See https://rubixkube.ai/security.',
   },
   {
     q: 'How does RubixKube isolate tenant data?',
-    a: 'The platform is multi-tenant by design. Tenant identity is derived and validated from JWT claims at the API boundary, and those claims thread through every layer—APIs, data stores, event streams, and agent execution contexts—so one customer\'s operational data is never accessible to another.',
+    a: 'Each organization sees only its own data. Every record belongs to one organization. Staff access to production is read-only by default, and staff changes to an organization need a second sign-in factor and are recorded.',
   },
   {
     q: 'Is RubixKube secure for regulated environments?',
-    a: 'Tenant-scoped data isolation, JWT-validated API boundaries, guardrailed agent actions with human approval gates, and full audit trails on every investigation step are built into the architecture. For specific compliance requirements, contact the RubixKube team.',
+    a: 'RubixKube is ISO/IEC 27001:2022 certified and can be self-hosted on Enterprise. Data is encrypted in transit and at rest, each organization sees only its own data, secret values are never collected, and raw data is deleted after 30 days. On Business and Enterprise, customer data is never used to train or tune any model other customers use. Rubix only reads until an admin allows more. For a questionnaire or certification details, email security@rubixkube.ai. See https://rubixkube.ai/security.',
   },
 
   /* ── Integrations & deployment ───────────────────────────────── */
@@ -79,7 +79,15 @@ export const llmFaqItems = [
   },
   {
     q: 'How do I deploy RubixKube?',
-    a: 'RubixKube is a managed SaaS platform. A lightweight Go-based observer agent deploys into your Kubernetes clusters and communicates with the RubixKube control plane. Setup connects your telemetry sources, collaboration tools, and defines your guardrail policies.',
+    a: 'Two ways. On the hosted service, you install a small observer in each Kubernetes cluster, cloud account or Linux server, and it connects out to RubixKube. Nothing connects in to it, and data is stored in Google Cloud in the United States. On Enterprise, RubixKube can run in your own environment. See https://rubixkube.ai/security.',
+  },
+  {
+    q: 'Does RubixKube work with my own AI model?',
+    a: 'Yes, on Business and Enterprise. By default Rubix uses Google Gemini models through Vertex AI.',
+  },
+  {
+    q: 'Does RubixKube train AI models on my data?',
+    a: 'On Business and Enterprise, no. Customer data is never used to train or tune any model other customers use. On the free Individual plan, content may be used to train RubixKube\'s own models. See https://rubixkube.ai/security.',
   },
 
   /* ── Technical architecture ──────────────────────────────────── */

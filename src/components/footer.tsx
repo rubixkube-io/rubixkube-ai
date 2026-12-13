@@ -46,6 +46,7 @@ const COLUMNS = [
   {
     title: 'Legal',
     links: [
+      { label: 'Security', href: '/security' },
       { label: 'Privacy', href: '/legal/privacy' },
       { label: 'Terms', href: '/legal/terms' },
     ],
@@ -116,8 +117,10 @@ function IsoMark() {
 function TrustRow() {
   return (
     <ul className="rk-ft-trust" aria-label="Certifications and programs">
-      <li title="ISO/IEC 27001:2022 certified" aria-label="ISO/IEC 27001:2022 certified">
-        <IsoMark />
+      <li title="ISO/IEC 27001:2022 certified">
+        <Link href="/security#certification" aria-label="ISO/IEC 27001:2022 certified. Security details" className="rk-ft-iso-link">
+          <IsoMark />
+        </Link>
       </li>
       <li title="Member of NVIDIA Inception">
         {/* eslint-disable-next-line @next/next/no-img-element -- small static badge, no resizing needed */}

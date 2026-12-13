@@ -221,6 +221,14 @@ export function PricingPageClient() {
                 </div>
               ))}
             </div>
+            <p className="mt-8 font-[family-name:var(--font-figtree)] text-[15px] leading-[1.6] text-[var(--mid)]">
+              Every plan: ISO/IEC 27001:2022 certified, encrypted in transit and at rest, and Rubix only reads
+              until you allow more.{' '}
+              <Link href="/security" className={siteLink}>
+                Security details
+                <ArrowRight className={siteLinkArrow} aria-hidden />
+              </Link>
+            </p>
           </motion.div>
         </div>
       </section>

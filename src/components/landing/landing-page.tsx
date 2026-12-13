@@ -6,6 +6,7 @@ import { FilmSection, HeroSection } from './hero-section'
 import { MetricsSection } from './metrics-section'
 import { BrainSection } from './brain-section'
 import { TestimonialsSection } from './testimonials-section'
+import { SecuritySection } from './security-section'
 import { ClosingLandingSection } from './closing-landing-section'
 import { LandingFooter } from './landing-footer'
 import type { LandingContentCardsProps } from './content-cards-section'
@@ -34,6 +35,7 @@ export function LandingPage({
         <ProductsSection />
         <BeliefsSection stories={beliefStories} />
         <TestimonialsSection />
+        <SecuritySection />
         <ClosingLandingSection />
         <LandingFooter latestPodcast={latestPodcast} latestBlog={latestBlog} />
       </main>

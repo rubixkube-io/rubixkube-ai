@@ -20,4 +20,8 @@ export const pricingFaqItems = [
     q: 'Does RubixKube change my infrastructure?',
     a: 'Only as far as you allow. Rubix reads by default. It opens pull requests and makes changes through the tools you connect, within the mode you choose: Observe, Assist or Auto.',
   },
+  {
+    q: 'Where is my data stored, and is it used for training?',
+    a: "On the hosted service, in Google Cloud in the United States. On Enterprise you can run RubixKube in your own environment instead. On Business and Enterprise, your data is never used to train or tune any model other customers use, and you can use your own model provider. See rubixkube.ai/security.",
+  },
 ] as const
