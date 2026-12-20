@@ -42,7 +42,7 @@ export const homepageFaqItems = [
   },
   {
     q: 'Does RubixKube work with Kubernetes, AWS, GCP, and my existing tools?',
-    a: 'Yes. RubixKube integrates with Kubernetes, AWS, GCP, and connects to tools you already use: Datadog, Grafana, OpenTelemetry, PagerDuty, Jira, Slack, GitHub, and more. It reads from your existing observability stack — no new agents to deploy, no new dashboards to learn. You get intelligence on day one without ripping out anything.',
+    a: 'Yes. RubixKube integrates with Kubernetes, AWS, GCP, and connects to tools you already use: Datadog, Grafana, OpenTelemetry, PagerDuty, Jira, Slack, GitHub, and more. On Kubernetes, one kubectl command installs a small observer in its own namespace. It only makes outbound connections to RubixKube. AWS, Google Cloud and servers get the observer through an install script. Tools like Datadog connect by webhook, with nothing to install, and you keep the tools you have.',
   },
   {
     q: 'Is RubixKube secure, and can I self-host it?',
