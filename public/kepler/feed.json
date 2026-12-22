@@ -117,8 +117,8 @@
     },
     {
       "id": "0.2.5-workspace",
-      "title": "Your whole workspace, side by side",
-      "content_text": "Open chats, terminals, browsers, and artifacts in their own panes. Split, drag, or zoom any pane, and keep layouts across tabs.\n- Time-grouped sidebar with workspace labels and one unified composer bar.\n- Translucent glass finish with adjustable opacity in Settings, Appearance.",
+      "title": "Beyond the chat box",
+      "content_text": "Chats, coding agents, terminals, browsers, files, and artifacts now live as equal first-class panes in one window.\n- Open any surface full-screen from a new tab, split side by side, and keep separate layouts across tabs.\n- Time-grouped sidebar, one unified composer, and adjustable macOS glass opacity.",
       "image": "0.2.5/workspace.webp",
       "date_published": "2026-12-22T04:30:00Z",
       "_kepler": {
