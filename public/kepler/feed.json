@@ -99,15 +99,15 @@
     },
     {
       "id": "0.2.5-agents",
-      "title": "Bring your coding agents into Kepler",
-      "content_text": "Run Claude Code, Codex, GitHub Copilot, OpenCode, Cline, and 13 more coding agents in their own sessions on your own account.\n- Open any agent side by side with your live infra chats and terminals.\n- Hand a fix straight from Kepler with evidence, then verify when it finishes.",
+      "title": "Use your own coding agents in Kepler",
+      "content_text": "Run Claude Code, Codex, GitHub Copilot, Antigravity and 14 more, each in its own pane and on your own account.\n- Kepler can hand over a fix with what it found, then check the result.\n- This is an experiment. Your agent uses its own permissions, not Kepler's.",
       "image": "0.2.5/agents.webp",
       "date_published": "2026-12-22T04:30:00Z",
       "_kepler": {
         "placement": "whats_new",
         "version": "0.2.5",
         "order": 1,
-        "image_alt": "Kepler connected to Claude Code, Codex, GitHub Copilot, Antigravity, OpenCode, Cline, Devin, Mistral Vibe, and Kiro",
+        "image_alt": "The new session menu in Kepler, listing Claude Code, Codex, Antigravity, GitHub Copilot and other coding agents",
         "action": {
           "kind": "settings",
           "section": "experiments",
@@ -117,28 +117,28 @@
     },
     {
       "id": "0.2.5-workspace",
-      "title": "Beyond the chat box",
-      "content_text": "Chats, coding agents, terminals, browsers, files, and artifacts now live as equal first-class panes in one window.\n- Open any surface full-screen from a new tab, split side by side, and keep separate layouts across tabs.\n- Time-grouped sidebar, one unified composer, and adjustable macOS glass opacity.",
+      "title": "A pane can hold anything",
+      "content_text": "Kepler is now a workspace, not a chat with a side panel. Put a chat, a coding agent, a terminal, the browser, a file and a map of prod in one tab.\n- They all split, move and zoom the same way. Moving one never restarts it.\n- Each tab keeps its layout, and it comes back when you reopen Kepler.",
       "image": "0.2.5/workspace.webp",
       "date_published": "2026-12-22T04:30:00Z",
       "_kepler": {
         "placement": "whats_new",
         "version": "0.2.5",
         "order": 2,
-        "image_alt": "Kepler split-pane workspace with a Chat pane and a Terminal pane side by side"
+        "image_alt": "One Kepler window with three panes: the memory graph, a terminal and a Claude Code session"
       }
     },
     {
       "id": "0.2.5-guardrails",
-      "title": "Fewer pauses, same guardrails",
-      "content_text": "Kepler now reads whole commands (pipes, loops, and scratch files) on macOS, Linux, and Windows, so safe checks run without stopping.\n- Scale and restart now work with your OK in Assist and Yolo. Deletes stay blocked everywhere.\n- Allow file edits for one chat without switching to Yolo, and trust new folders once.",
+      "title": "Kepler understands the whole command",
+      "content_text": "We rebuilt the check that decides if a command is safe. It now follows loops, pipes and temp files, so more read-only checks run without stopping.\n- Scale and restart now work in Assist and Yolo, and ask you first.\n- Deletes stay blocked in every mode.",
       "image": "0.2.5/guardrails.webp",
       "date_published": "2026-12-22T04:30:00Z",
       "_kepler": {
         "placement": "whats_new",
         "version": "0.2.5",
         "order": 3,
-        "image_alt": "Kepler approval card asking to restart a Kubernetes deployment",
+        "image_alt": "Kepler counted errors in every service on its own, then stopped to ask before restarting checkout",
         "action": {
           "kind": "settings",
           "section": "permissions",
@@ -147,16 +147,16 @@
       }
     },
     {
-      "id": "0.2.5-control",
-      "title": "Reasoning effort, Artifacts, and MCP skills",
-      "content_text": "More control over how Kepler thinks, stores findings, and extends with your tools.\n- Pick reasoning effort per model right from the model menu.\n- Artifacts open in their own pane, with one-click migration from old memory pages.\n- Review and turn on skills served by your connected MCP servers.",
-      "image": "0.2.5/control.webp",
+      "id": "0.2.5-harness",
+      "title": "Kepler does more in one step",
+      "content_text": "Code mode reads many files and sources together, then gives the model only what matters.\n- It can only read. Changes stay separate and follow your mode.\n- A new chat sends the model about half as much text, with 14 tools instead of 56.",
+      "image": "0.2.5/harness.webp",
       "date_published": "2026-12-22T04:30:00Z",
       "_kepler": {
         "placement": "whats_new",
         "version": "0.2.5",
         "order": 4,
-        "image_alt": "Kepler reasoning effort selector set to High in front of an Artifact report",
+        "image_alt": "Kepler answers which prod services have no memory limit after one code step",
         "action": {
           "kind": "link",
           "url": "https://docs.rubixkube.ai/getting-started/whats-new",
