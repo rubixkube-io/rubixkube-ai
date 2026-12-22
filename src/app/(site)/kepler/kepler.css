@@ -265,9 +265,9 @@
   .kl .statement .two{grid-template-columns:minmax(0,1fr)}
 }
 .kl .cards{padding:0 var(--gut) clamp(96px,14vw,180px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.4vw,20px);align-items:start}
-.kl .card{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;padding:18px;display:flex;flex-direction:column;justify-content:space-between;background:center/cover no-repeat;color:#fff}
+.kl .card{position:relative;aspect-ratio:4/5;border-radius:20px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;background:center/cover no-repeat;color:#fff}
 .kl .card:nth-child(even){margin-top:clamp(48px,7vw,104px)}
-.kl .card.img::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,6,15,0) 35%,rgba(4,6,15,.75))}
+.kl .card.img::before{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(180deg,rgba(4,6,15,0) 35%,rgba(4,6,15,.75))}
 .kl .card > *{position:relative}
 .kl .card .tag{align-self:flex-start}
 .kl .card h3{margin-top:10px;font:400 clamp(18px,1.6vw,23px)/1.18 var(--display);letter-spacing:-0.02em}

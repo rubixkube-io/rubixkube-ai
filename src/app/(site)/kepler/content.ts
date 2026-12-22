@@ -43,7 +43,7 @@ export const WHY = {
 }
 
 export const CARDS = [
-  { tag: 'Privacy', title: 'Your data stays with you', copy: 'Kepler runs on your machine with the credentials already there. Keys stay in your keychain. Use a local model and nothing leaves your laptop.', image: 'eclipse.webp', position: '62% 70%' },
+  { tag: 'Privacy', title: 'Your data stays with you', copy: 'Kepler runs on your machine with the credentials already there. Bring your own model keys, free on every plan. Keys stay in your keychain. Use a local model and nothing leaves your laptop.', image: 'eclipse.webp', position: '62% 70%' },
   { tag: 'Evidence', title: 'Every finding shows its proof', copy: 'The commands it ran, what it saw, and what it is only guessing.', image: 'ch-night.webp' },
   { tag: 'Control', title: 'It suggests. You decide.', copy: 'It asks before it changes anything, and can never loosen its own limits.', image: 'ch-ring.webp' },
   { tag: 'Memory', title: 'It remembers, for you', copy: 'What you teach it stays with you and makes the next incident shorter.', image: 'ch-lights.webp', position: '60% 50%' },
