@@ -98,6 +98,73 @@
       }
     },
     {
+      "id": "0.2.5-agents",
+      "title": "Use your own coding agents in Kepler",
+      "content_text": "Run Claude Code, Codex, GitHub Copilot, Antigravity and 14 more, each in its own pane and on your own account.\n- Kepler can hand over a fix with what it found, then check the result.\n- This is an experiment. Your agent uses its own permissions, not Kepler's.",
+      "image": "0.2.5/agents.webp",
+      "date_published": "2026-12-22T04:30:00Z",
+      "_kepler": {
+        "placement": "whats_new",
+        "version": "0.2.5",
+        "order": 1,
+        "image_alt": "The new session menu in Kepler, listing Claude Code, Codex, Antigravity, GitHub Copilot and other coding agents",
+        "action": {
+          "kind": "settings",
+          "section": "experiments",
+          "label": "Turn on in Experiments"
+        }
+      }
+    },
+    {
+      "id": "0.2.5-workspace",
+      "title": "A pane can hold anything",
+      "content_text": "Kepler is now a workspace, not a chat with a side panel. Put a chat, a coding agent, a terminal, the browser, a file and a map of prod in one tab.\n- They all split, move and zoom the same way. Moving one never restarts it.\n- Each tab keeps its layout, and it comes back when you reopen Kepler.",
+      "image": "0.2.5/workspace.webp",
+      "date_published": "2026-12-22T04:30:00Z",
+      "_kepler": {
+        "placement": "whats_new",
+        "version": "0.2.5",
+        "order": 2,
+        "image_alt": "One Kepler window with three panes: the memory graph, a terminal and a Claude Code session"
+      }
+    },
+    {
+      "id": "0.2.5-guardrails",
+      "title": "Kepler understands the whole command",
+      "content_text": "We rebuilt the check that decides if a command is safe. It now follows loops, pipes and temp files, so more read-only checks run without stopping.\n- Scale and restart now work in Assist and Yolo, and ask you first.\n- Deletes stay blocked in every mode.",
+      "image": "0.2.5/guardrails.webp",
+      "date_published": "2026-12-22T04:30:00Z",
+      "_kepler": {
+        "placement": "whats_new",
+        "version": "0.2.5",
+        "order": 3,
+        "image_alt": "Kepler counted errors in every service on its own, then stopped to ask before restarting checkout",
+        "action": {
+          "kind": "settings",
+          "section": "permissions",
+          "label": "Review permissions"
+        }
+      }
+    },
+    {
+      "id": "0.2.5-harness",
+      "title": "Kepler does more in one step",
+      "content_text": "Code mode reads many files and sources together, then gives the model only what matters.\n- It can only read. Changes stay separate and follow your mode.\n- A new chat sends the model about half as much text, with 14 tools instead of 56.",
+      "image": "0.2.5/harness.webp",
+      "date_published": "2026-12-22T04:30:00Z",
+      "_kepler": {
+        "placement": "whats_new",
+        "version": "0.2.5",
+        "order": 4,
+        "image_alt": "Kepler answers which prod services have no memory limit after one code step",
+        "action": {
+          "kind": "link",
+          "url": "https://docs.rubixkube.ai/getting-started/whats-new",
+          "label": "See full release notes"
+        }
+      }
+    },
+    {
       "id": "pro-welcome",
       "title": "Welcome to Kepler Pro",
       "content_text": "War rooms, automations, remote access, channels, topology and hosted models are on. Your usage and invoices are in Settings, Plan & Usage.",
